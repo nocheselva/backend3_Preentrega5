@@ -1,8 +1,14 @@
-# ShipNow API — Pre-entrega Módulo 4 (Logging y Monitoreo Básico)
+# ShipNow API — Pre-entrega Módulo 5 (Documentación con Swagger / OpenAPI)
 
-API desarrollada en Node.js y Express con arquitectura por capas (`routes`, `controllers`, `services`, `repositories`, `models`, `constants`, `middlewares`, `errors` y `config`), persistencia en MongoDB Atlas mediante Mongoose y sistema de logging con **Winston** y rotación diaria de archivos.
+API backend de **ShipNow** desarrollada con Node.js, Express y MongoDB/Mongoose, con sistema de logging estructurado mediante Winston y documentación interactiva con **Swagger UI** en `/api/docs`.
 
-## Requisitos y configuración
+## Requisitos previos
+
+- Node.js (versión 18 o superior recomendada)
+- Cuenta o instancia de MongoDB (por ejemplo, MongoDB Atlas)
+- Archivo `.env` configurado a partir de `.env.example`
+
+## Cómo levantar el servidor
 
 1. Instala las dependencias:
    ```bash
